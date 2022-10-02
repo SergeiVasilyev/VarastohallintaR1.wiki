@@ -1,6 +1,6 @@
 # Varastointijärjestelmä
 
-**Varasto** - A (auto-ala), R (rakennusala) \
+**Varasto** - A (auto-ala), R (rakennusala)... \
 **Teline (rivi)** - A, B, C, D… \
 **Hylly (taso)** - 1-9  \
 **Sijainti** - 1-9  \
