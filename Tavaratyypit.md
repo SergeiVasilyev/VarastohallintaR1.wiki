@@ -15,4 +15,4 @@ Esimerkiksi:
 | Makita DDF453SYE | 21 | 1 | 1 kpl |
 | Makita DDF453SYE | 22 | 1 | 1 kpl |
 | Makita DDF453SYE | 23 | 1 | 1 kpl |
-| Ankkuriruuvi PROF rst A2 T20 5x40 | 35 | 5 | 250 kpl |
+| Ankkuriruuvi PROF rst A2 T20 5x40 | 24 | 5 | 250 kpl |
