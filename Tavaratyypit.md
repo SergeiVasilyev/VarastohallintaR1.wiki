@@ -8,7 +8,7 @@ Tähän on useita syitä:
 
 Esimerkiksi:
 1. Tietokannassa 3 porakonetta Makita DDF453SYE, niiden koodit ovat **#21, #22, #23**
-2. Tietokannassa 5 laatikkoa ankkuriruuvi PROF rst A2 T20 5x40 laatikossa on 250kpl, niillä kaikilla on sama yksi koodi mm. **#24**.
+2. Tietokannassa 5 laatikkoa ankkuriruuvi PROF rst A2 T20 5x40 laatikossa on 250kpl, niillä kaikilla on sama yksi koodi **#24**.
 
 | Nimi, merkki, tyyppi | Koodi | Kappale | Pakkaus |
 |---|---|---|---|
