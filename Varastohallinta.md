@@ -1,5 +1,6 @@
 
-# Varastohallinta-projektin tavoitteena on luoda Rasekon koululle varastonhallintajärjestelmä.
+# Varastohallinta-projektin 
+tavoitteena on luoda Rasekon koululle varastonhallintajärjestelmä.
 ### Päätavoitteet:
 1. Luo käyttäjä- ja järjestelmänvalvoja rooleja: hallinta, varastotyöntekijä, opettaja, opiskelija, edistynyt opiskelija ja järjestelmänvalvoja (superkäyttäjä)
 2. Roolien muokkaaminen
