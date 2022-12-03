@@ -1,4 +1,4 @@
-# Setting Up and Installing Nginx and Gunicorn on Ubuntu 20.04
+# Setting Up and Installing Nginx and Gunicorn on Ubuntu 
 
 
 ## Installing
