@@ -2,7 +2,7 @@
 
 
 ## Installing
-[www.digitalocean.com](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-20-04-ru#checking-for-the-gunicorn-socket-file)
+[https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-20-04-ru#checking-for-the-gunicorn-socket-file](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-20-04-ru#checking-for-the-gunicorn-socket-file)
 
 ## Use this command to check errors
 `sudo tail -F /var/log/nginx/error.log`
