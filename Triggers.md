@@ -4,7 +4,8 @@
 create OR REPLACE function upd_returned_date() returns trigger as $upd_returned_date$
    begin
       UPDATE VARASTO_RENTAL_EVENT set RETURNED_DATE=now()
-         FROM VARASTO_GOODS VG where VARASTO_RENTAL_EVENT.ITEM_ID = VG.id and RETURNED_DATE isnull and estimated_date<now() and VG.cat_name_id = 1;
+         FROM VARASTO_GOODS VG
+         where VARASTO_RENTAL_EVENT.ITEM_ID = VG.id and RETURNED_DATE isnull and estimated_date<now() and VG.cat_name_id = 1;
    return NULL;
    end;
 $upd_returned_date$ LANGUAGE plpgsql;
@@ -21,7 +22,8 @@ When we add something to the Rental_event table, the trigger will update all con
 create OR REPLACE function upd_returned_date() returns trigger as $upd_returned_date$
    begin
       UPDATE VARASTO_RENTAL_EVENT set REMARKS='6'
-         FROM VARASTO_GOODS VG where VARASTO_RENTAL_EVENT.ITEM_ID = VG.id and RETURNED_DATE isnull and estimated_date<now() and VG.cat_name_id = 1;
+         FROM VARASTO_GOODS VG
+         where VARASTO_RENTAL_EVENT.ITEM_ID = VG.id and RETURNED_DATE isnull and estimated_date<now() and VG.cat_name_id = 1;
       return NULL;
       end;
 $upd_returned_date$ LANGUAGE plpgsql;
