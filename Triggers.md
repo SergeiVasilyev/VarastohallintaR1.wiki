@@ -19,7 +19,7 @@ CREATE OR REPLACE TRIGGER upd_returned_date BEFORE INSERT ON VARASTO_RENTAL_EVEN
 When we add something to the Rental_event table, the trigger will update all consumables that are past due and set Remarks to 6.
 
 ```SQL
-create OR REPLACE function upd_returned_date() returns trigger as $upd_returned_date$
+CREATE OR REPLACE function upd_returned_date() returns trigger as $upd_returned_date$
    begin
       UPDATE VARASTO_RENTAL_EVENT set REMARKS='6'
          FROM VARASTO_GOODS VG
