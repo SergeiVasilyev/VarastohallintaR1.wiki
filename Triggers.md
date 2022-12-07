@@ -1,7 +1,7 @@
 ### Set return date to date_now value in Rental_event table where product catigory is consumables and return date is past due. 
 
 ```SQL
-create OR REPLACE function upd_returned_date() returns trigger as $upd_returned_date$
+CREATE OR REPLACE function upd_returned_date() returns trigger as $upd_returned_date$
    begin
       UPDATE VARASTO_RENTAL_EVENT set RETURNED_DATE=now()
          FROM VARASTO_GOODS VG
