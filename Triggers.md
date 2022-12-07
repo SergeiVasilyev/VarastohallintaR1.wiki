@@ -5,7 +5,7 @@ CREATE OR REPLACE function upd_returned_date() returns trigger as $upd_returned_
    begin
       UPDATE VARASTO_RENTAL_EVENT set RETURNED_DATE=now()
          FROM VARASTO_GOODS VG
-         where VARASTO_RENTAL_EVENT.ITEM_ID = VG.id and RETURNED_DATE isnull and estimated_date<now() and VG.cat_name_id = 1;
+         WHERE VARASTO_RENTAL_EVENT.ITEM_ID = VG.id and RETURNED_DATE isnull and estimated_date<now() and VG.cat_name_id = 1;
    return NULL;
    end;
 $upd_returned_date$ LANGUAGE plpgsql;
