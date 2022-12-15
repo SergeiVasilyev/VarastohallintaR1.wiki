@@ -7,3 +7,10 @@
 [https://pypi.org/project/django-widget-tweaks/](https://pypi.org/project/django-widget-tweaks/)
 
 [https://www.educative.io/answers/how-to-customize-django-forms-using-django-widget-tweaks](https://www.educative.io/answers/how-to-customize-django-forms-using-django-widget-tweaks)
+
+### Capture Photo From Camera using Javascript
+[https://usefulangle.com/post/352/javascript-capture-image-from-camera](https://usefulangle.com/post/352/javascript-capture-image-from-camera)
+[https://usefulangle.com/post/353/javascript-canvas-image-upload](https://usefulangle.com/post/353/javascript-canvas-image-upload)
+
+
+
