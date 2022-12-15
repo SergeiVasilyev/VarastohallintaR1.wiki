@@ -20,4 +20,5 @@
 [https://barcode.tec-it.com/ru/Code128?data=f38](https://barcode.tec-it.com/ru/Code128?data=f38)
 
 
-
+### bootstrap-input-spinner
+[https://shaack.com/projekte/bootstrap-input-spinner/](https://shaack.com/projekte/bootstrap-input-spinner/)
