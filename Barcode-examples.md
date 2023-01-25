@@ -1,5 +1,3 @@
-# Viivakoodi esimerkki
-
 
 ## Opiskelija koodi
 
