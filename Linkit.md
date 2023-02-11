@@ -20,6 +20,7 @@
 [https://usefulangle.com/post/353/javascript-canvas-image-upload](https://usefulangle.com/post/353/javascript-canvas-image-upload)
 
 ### Barcode generator
+[https://www.barcode-generator.org](https://www.barcode-generator.org)
 [https://barcode.tec-it.com/ru/Code128?data=f38](https://barcode.tec-it.com/ru/Code128?data=f38)
 
 
