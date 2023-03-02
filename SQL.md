@@ -1,4 +1,4 @@
-# Is possible to rent SQL query in getProducts2() function
+# Is possible to rent SQL query in getProducts() function
 
 SQL query get all products according STORAGE_ID. 
 
