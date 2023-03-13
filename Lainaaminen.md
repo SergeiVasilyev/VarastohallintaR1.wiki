@@ -1,13 +1,14 @@
 # Koulutusmateriaalien vuokraamisen ominaisuudet
 
-Toisin kuin työkaluluokka, joka on aina yksi pakkauksessa, kulutustarvikkeet sisältävät tietyn määrän tavaroita pakkauksessa eri mittausjärjestelmissä.
+Toisin kuin työkalukategoriassa, joka sisältää aina yhden työkalun pakkauksessa, kulutusosat sisältävät muutamia tavaroita pakkauksessa eri mittausjärjestelmissä.
+
 Tällaisia ​​tavaroita voi vuokrata pakkauksissa (kpl) tai sisällössä (litrat, kilogrammat, metrit, kuutiometrit, kappaleet).
 
-Kulutustarvikkeita ei tarvitse palauttaa, vaikka arvioitu palautuspäivä ilmoitetaan. Järjestelmä ei myöskään merkitse sellaisia ​​tavaroita "vanhentuneiksi", jos tavaroita ei ole palautettu ajoissa. (Jatkossa voidaan ottaa käyttöön automaattinen vuokrasopimuksen irtisanominen).
+Kulutustarvikkeita ei tarvitse palauttaa, vaikka arvioitu palautuspäivä ilmoitetaan. Järjestelmä ei myöskään merkitse sellaisia ​​tavaroita "Erääntyneeksi", jos tavaroita ei ole palautettu ajoissa. (Jatkossa voidaan ottaa käyttöön automaattinen vuokraamisen päättyminen).
 
-Jos vuokraustapa valittiin paketeissa, ne mitataan aina kappaleina.
+Jos vuokraustapa valittiin paketeina, niin ne mitataan aina kappaleina.
 
-Jos tavaran sisällöksi valittiin vuokraustapa, esim. 10 m lankaa vuokrattiin kelasta, jossa 20 m, niin kokonaisista pakkauksista tulee 1 vähemmän ja kokonaissummasta vähennetään 10 m. Mutta palautettaessa tällä menetelmällä vuokrattuja tavaroita tavaroiden kokonaismäärä kasvaa, mutta kokonaisten pakettien määrä ei kasva.
+Jos tavaran vuokraustavaksi valittiin "tuotesisältö", esim. 10 m johtoa vuokrattiin kelasta, jossa on 20 m, niin kokonaisista pakkauksista tulee 1 vähemmän ja kokonaissummasta vähennetään 10 m. Mutta palautettaessa tällä menetelmällä vuokrattuja tavaroita tuotesisältö kasvaa, mutta kokonaisten pakettien määrä ei kasva.
 
 Tämä johtuu siitä, että lankakelasta ei enää tule koko vyyhtiä, vaan se koostuu tietystä määrästä segmenttejä.
 
