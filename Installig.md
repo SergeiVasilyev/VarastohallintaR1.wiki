@@ -14,10 +14,10 @@ Copy keys into `varasto/` folder
 `python manage.py createsuperuser`
 
 # Initialization
-http://<host_name>/initialize
+http://localhost:8000/initialize
 
 # Super user settings
-http://<host_name>/admin/varasto/customuser/
+http://localhost:8000/admin/varasto/customuser/
 
 * Set superuser Role to **superuser**
 * Select **Storage staff** permission 
