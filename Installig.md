@@ -17,6 +17,8 @@ Copy keys into `varasto/` folder
 http://127.0.0.1/initialize
 
 # Super user settings
+http://127.0.0.1/admin/varasto/customuser/
+
 * Set superuser Role to **superuser**
 * Select **Storage staff** permission 
 * Add **Administrator** group
