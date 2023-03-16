@@ -1,3 +1,6 @@
+# Python version
+Python 3.9.6
+
 # Installing virtual env
 `python -m venv venv`
 
