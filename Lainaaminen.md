@@ -1,4 +1,4 @@
-# Koulutusmateriaalien vuokraamisen ominaisuudet
+# Kulutusmateriaalien vuokraamisen ominaisuudet
 
 Toisin kuin työkalukategoriassa, joka sisältää aina yhden työkalun pakkauksessa, kulutusosat sisältävät muutamia tavaroita pakkauksessa eri mittausjärjestelmissä.
 
