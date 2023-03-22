@@ -13,8 +13,7 @@ Jos tavaran vuokraustavaksi valittiin "tuotesisältö" (esim. vuokrataan 10 m jo
 Se johtuu siitä, että johtokelasta ei enää tule koko vyyhtiä, vaan se koostuu muutamasta määrästä segmenttejä.
 
 
-![wiki/pics/VARASTO KULUTUSMATERIALIT PALAUTAMINEN (1).png](wiki/pics/VARASTO KULUTUSMATERIALIT PALAUTAMINEN (1).png)
-
+![https://github.com/SergeiVasilyev/VarastohallintaR1/blob/main/wiki/pics/VARASTO%20KULUTUSMATERIALIT%20PALAUTAMINEN%20(1).png?raw=true](https://github.com/SergeiVasilyev/VarastohallintaR1/blob/main/wiki/pics/VARASTO%20KULUTUSMATERIALIT%20PALAUTAMINEN%20(1).png?raw=true)
 
 
 
