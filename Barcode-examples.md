@@ -10,6 +10,6 @@ Opiskelija koodi alkaa numeroksi
 
 ![https://github.com/SergeiVasilyev/VarastohallintaR1/blob/main/wiki/pics/Barcodes/a132.gif?raw=true](https://github.com/SergeiVasilyev/VarastohallintaR1/blob/main/wiki/pics/Barcodes/a132.gif?raw=true)
 
-"a" - tarkoittaa varasto koodi mm. Auto-ala
+"a" - tarkoittaa varasto koodi esim. Auto-ala
 
 Jos koodin ensimmäinen merkki ei ole numero, järjestelmä määrittelee sen tuotekoodiksi
